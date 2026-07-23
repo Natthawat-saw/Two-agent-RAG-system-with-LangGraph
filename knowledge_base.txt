@@ -1,0 +1,19 @@
+Company Policy Handbook - Excerpts
+
+International Travel Policy:
+Employees traveling internationally for business must obtain written approval from their department head at least 14 days before departure. All international trips must be booked through the corporate travel portal to ensure travel insurance coverage. The company covers economy-class airfare for flights under 8 hours and premium-economy for longer flights. A daily per diem of 80 USD applies for meals and incidentals in most countries, with an adjusted rate of 110 USD for high-cost cities such as Tokyo, Zurich, and New York. Employees must complete a travel safety briefing and register their itinerary with the security office before departure.
+
+Domestic Travel Policy:
+Domestic business travel requires manager approval submitted through the HR system at least 5 business days in advance. Employees may book economy-class flights or standard-class rail tickets. Hotel accommodation is capped at 120 USD per night unless the destination city is designated as high-cost. Mileage reimbursement for personal vehicle use is 0.55 USD per kilometer.
+
+Expense Reimbursement Policy:
+All business expenses must be submitted through the expense management system within 30 days of the transaction date. Original receipts are required for any expense above 25 USD. Alcohol is not reimbursable except when entertaining clients with prior director approval. Late submissions beyond 60 days will not be reimbursed.
+
+Remote Work Policy:
+Employees may work remotely up to 3 days per week with manager approval. Fully remote arrangements require approval from both the department head and HR. Remote employees must be reachable during core hours from 10:00 to 16:00 local time and must use the company VPN when accessing internal systems.
+
+Annual Leave Policy:
+Full-time employees accrue 15 days of paid annual leave per year, increasing to 20 days after 5 years of service. Leave requests must be submitted at least 7 days in advance for absences of 3 days or more. A maximum of 5 unused leave days may be carried over to the following year and must be used by March 31.
+
+Information Security Policy:
+All employees must enable multi-factor authentication on company accounts. Confidential documents may not be stored on personal devices or personal cloud storage. Suspected security incidents must be reported to the IT Security team within 1 hour of discovery.

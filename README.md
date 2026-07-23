@@ -8,11 +8,11 @@ A simple multi-agent system that answers questions from a local knowledge base u
 User query
    │
    ▼
-┌─────────────────────┐   raw snippets   ┌─────────────────────┐
+┌─────────────────────┐   raw snippets     ┌─────────────────────┐
 │  Data Retriever      │ ───────────────▶ │  Report Generator    │ ──▶ final answer
-│  (ReAct agent +      │                  │  (LLM synthesizer,   │
-│   custom search tool)│                  │   no tools)          │
-└─────────────────────┘                  └─────────────────────┘
+│  (ReAct agent +      │                   │  (LLM synthesizer,  │
+│   custom search tool)│                   │   no tools)         │
+└─────────────────────┘                    └─────────────────────┘
         LangGraph sequential workflow: retrieve → generate → END
 ```
 
@@ -35,21 +35,6 @@ set OPENAI_BASE_URL=https://gen.ai.kku.ac.th/nidaacth/api/v1
 set OPENAI_MODEL=gpt-5.4-mini
 ```
 
-The code also supports, with no changes, either the Azure OpenAI endpoint provided in the test:
-
-```bash
-export AZURE_OPENAI_ENDPOINT="https://oaibblinnocandiddate01.openai.azure.com/"
-export AZURE_OPENAI_API_KEY="<your subscription key>"
-export AZURE_OPENAI_DEPLOYMENT="gpt-5-mini"
-```
-
-or a standard OpenAI key:
-
-```bash
-export OPENAI_API_KEY="sk-..."
-```
-
-No API keys are stored in the code — everything is read from environment variables.
 
 ## Run
 
